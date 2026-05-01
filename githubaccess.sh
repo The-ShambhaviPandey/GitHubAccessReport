@@ -11,7 +11,7 @@ REPO_NAME=$2
 #  HELPER: ARGUMENT CHECK 
 check_args() {
   if [[ $# -ne 2 ]]; then
-    echo "Usage: ./github_read_access.sh <repo_owner> <repo_name>"
+    echo "Usage: ./githubaccess.sh <repo_owner> <repo_name>"
     exit 1
   fi
 }
